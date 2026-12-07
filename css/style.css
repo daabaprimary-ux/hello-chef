@@ -1,0 +1,225 @@
+body{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+.page1{
+height: 130vh;
+width:100% ;
+
+
+}
+.navbar{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    
+   
+    
+}
+.logo{
+    height: 100%;
+    width: 30%;
+    background-color: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img{
+    height: 100%;
+    width: 70%;
+    
+}
+.menu{
+height:100% ;
+width:40% ;
+background-color:none;
+display: flex;
+
+
+
+}
+
+
+ .login{
+height: 100%;
+width:40% ;
+background-color:none ;
+display: flex;
+justify-content: center;
+align-items: center;
+ }
+   
+ .list{
+    height: 100%;
+    width: 100%;
+    display: flex;
+ }
+   .list li{
+font-size: 10px;
+list-style: none;
+margin: 10px;
+   }
+
+
+  
+.heading{
+    height: 40%;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+
+.login button{
+
+    height: 50%;
+    width: 50%;
+    background-color:white;
+border-radius: 40px;
+color: orangered;
+border: 1px solid orangered;
+}
+
+   .heading button{
+   height: 90%;
+    width: 10%;
+    background-color:orangered;
+border-radius: 30px;
+
+
+   }
+   .heading h2{
+    font-weight: lighter;
+    font-size: small;
+
+
+
+   }
+   .login text{
+color: red;
+
+   }
+
+.image{
+    height: 40%;
+    width: 100%;
+    display: flex;
+
+}
+
+.image1{
+    height: 100%;
+    width: 30%;
+
+}
+
+.image1 img{
+    height: 80%;
+    width: 80%;
+}
+
+.image2{
+    height: 100%;
+    width: 40%;
+
+}
+
+.image2 video{
+    height: 70%;
+    width: 80%;
+}
+
+.image3{
+    height: 100%;
+    width: 30%;
+
+}
+
+.image3 img{
+    height: 80%;
+    width: 80%;
+}
+
+.ul .list{
+    height: 100%;
+    width: 100%;
+    display: flex;
+ }
+.ul .list{
+font-size: 10px;
+list-style: none;
+margin: 40px;
+   }
+
+
+.page2{
+height: 100vh;
+width: 100%;
+}
+
+.recipe h1{
+
+    height: 40%;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.imagex{
+    height: 40%;
+    width: 100%;
+    display: flex;
+
+}
+
+.image1a{
+    height: 100%;
+    width: 30%;
+
+}
+
+.image1a img{
+    height: 50%;
+    width: 50%;
+}
+
+
+.image2a{
+    height: 100%;
+    width: 30%;
+
+}
+
+.image2a img{
+    height: 50%;
+    width: 50%;
+}
+
+.image3a{
+    height: 100%;
+    width: 30%;
+
+}
+
+.image3a img{
+    height: 50%;
+    width: 50%;
+}
+.food button{
+
+      height: 90%;
+    width: 10%;
+    background-color:orangered;
+border-radius: 30px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 330px;
+}
